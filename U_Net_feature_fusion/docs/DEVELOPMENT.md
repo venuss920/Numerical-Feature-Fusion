@@ -53,16 +53,3 @@ python -m numerical_feature_fusion.train --config configs/default.yaml
 pip install pytest
 PYTHONPATH=src pytest
 ```
-
-## Notes on refactoring
-
-This is a Python-module refactor of the supplied notebook, not a byte-for-byte export. It preserves the dual-input U-Net concept, Dice loss, default image/numerical tensor dimensions, and principal training hyperparameters. It also makes several engineering changes:
-
-- Removes machine-specific absolute paths.
-- Fits numerical scaling on training data only.
-- Pairs image/mask files by relative filename.
-- Applies image/mask augmentation together.
-- Derives dataset lengths from available files rather than hard-coding 287 and 21 samples.
-- Saves the scaler and training history with the model checkpoint.
-
-Validate the refactored pipeline against the original experiment before treating its metrics as directly comparable. In particular, verify numerical CSV row order against image sample order and confirm the binary mask encoding.
