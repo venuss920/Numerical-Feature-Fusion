@@ -1,4 +1,4 @@
-# Master Thesis
+# Master's Thesis Overview
 
 # Title: Detection of Windows in Outdoor RGB Images via Camera Behavior Mode.
 
