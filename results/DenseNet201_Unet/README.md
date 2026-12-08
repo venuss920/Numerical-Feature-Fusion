@@ -119,17 +119,3 @@ The original proposed model achieved the highest validation Mean IoU of **0.9213
 Despite the improvement in training metrics after fine-tuning, the original pre-trained model demonstrated slightly better overall validation segmentation performance.
 
 These results indicate that the pre-trained DenseNet201 feature representations provide a strong foundation for window segmentation when combined with a U-Net decoder and numerical feature fusion.
-
-## 7. Results Directory
-
-Training and validation visualizations are stored in the following directory:
-
-```text
-results/
-└── proposed_model/
-    ├── README.md
-    ├── dice_loss.png
-    ├── mean_iou.png
-    ├── fine_tuned_dice_loss.png
-    └── fine_tuned_mean_iou.png
-```
