@@ -62,31 +62,3 @@ The U-Net architecture achieved a validation Mean IoU of **0.8378**, with a vali
 Although the model demonstrates relatively stable generalization behaviour, its overall segmentation performance is lower than that of the proposed DenseNet201 + U-Net architecture.
 
 These results indicate that a conventional U-Net architecture can learn meaningful window segmentation features, but incorporating a pre-trained DenseNet201 encoder can provide stronger feature representations for this task.
-
-## 6. Comparison with the Proposed Architecture
-
-The following table compares the validation performance of the standalone U-Net architecture with the proposed DenseNet201 + U-Net architecture.
-
-| Evaluation Metric | U-Net | DenseNet201 + U-Net |
-|---|---:|---:|
-| Validation Dice Loss | 0.1129 | 0.0645 |
-| Validation Precision | 0.9225 | 0.9759 |
-| Validation Recall | 0.8505 | 0.8781 |
-| Validation Mean IoU | 0.8378 | 0.9213 |
-
-### Key Observations
-
-- The proposed DenseNet201 + U-Net architecture achieved a higher validation Mean IoU of 0.9213 compared with 0.8378 for the standalone U-Net.
-- The proposed architecture achieved higher validation precision and recall.
-- The validation Dice Loss was lower for the DenseNet201-based architecture.
-- The standalone U-Net demonstrated relatively stable training and validation behaviour but achieved lower overall segmentation accuracy.
-
-## 7. Conclusion
-
-The experimental results demonstrate that the standalone U-Net architecture provides a reasonable baseline for window segmentation using RGB images and numerical features.
-
-However, the proposed DenseNet201 + U-Net architecture achieves considerably better segmentation performance.
-
-The validation Mean IoU improves from 0.8378 to 0.9213, corresponding to an improvement of approximately 8.35 percentage points.
-
-This comparison highlights the benefits of using transfer learning with a pre-trained DenseNet201 encoder combined with a U-Net decoder for pixel-wise window segmentation.
