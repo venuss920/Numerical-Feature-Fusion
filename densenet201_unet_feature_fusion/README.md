@@ -101,6 +101,13 @@ Provide one CSV file for training and one for validation. Each CSV must have exa
 
 The first two columns are treated as metadata and excluded, matching the notebook's `[:, :, :, 2:]` feature selection. All remaining columns are used as model features.
 
+Numerical Data feature vector handling For training and Validation set
+the numerical data is of form T he 12 columns of data are (Q = Quality, hdop = Horizontal Degree of Precision, ns = nanoseconds, IMU = Inertial Measurement Unit).
+
+Note: The table below is an example of an image.
+
+image.png
+
 For example, if the CSV has 14 columns, the model receives 12 numerical features per image.
 
 ```text
