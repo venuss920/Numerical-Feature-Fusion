@@ -149,11 +149,3 @@ PYTHONPATH=src pytest
 ## Developer documentation
 
 See [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) for tensor contracts, data assumptions, training lifecycle, and implementation notes.
-
-
-
-
-
-[7] O. Ronneberger, P. Fischer, and T. Brox, “U-Net: Convolutional Networks for Biomedical Image Segmentation,” May 2015.
-
->>>>>>> c6f892a82419330cf1fd0319ab2482b4759b15cc
