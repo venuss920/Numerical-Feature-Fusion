@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data and private material
+data/*
+!data/**/.gitkeep
+*.csv
+*.bmp
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+
+# Model weights and experiment outputs
+*.h5
+*.keras
+*.weights
+*.joblib
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+mlruns/
+logs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
