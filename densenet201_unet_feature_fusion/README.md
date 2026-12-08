@@ -104,7 +104,8 @@ The first two columns are treated as metadata and excluded, matching the noteboo
 Numerical Data feature vector handling For training and Validation set
 the numerical data is of form T he 12 columns of data are (Q = Quality, hdop = Horizontal Degree of Precision, ns = nanoseconds, IMU = Inertial Measurement Unit).
 
-"![image.png](attachment:image.png)\n"
+<img width="637" height="110" alt="image" src="https://github.com/user-attachments/assets/3670c2dd-1ab1-4bce-8059-5094a5930d45" />
+
 
 Note: The table below is an example of an image.
 
