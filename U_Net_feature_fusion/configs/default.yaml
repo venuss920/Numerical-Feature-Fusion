@@ -1,0 +1,26 @@
+# Update these paths for your local dataset.
+seed: 42
+
+data:
+  train_image_dir: data/train/image
+  train_mask_dir: data/train/label
+  validation_image_dir: data/val/image
+  validation_mask_dir: data/val/label
+  train_numerical_csv: data/numerical/train.csv
+  validation_numerical_csv: data/numerical/validation.csv
+  image_size: [256, 256]
+  numerical_features: 12
+
+model:
+  base_filters: 64
+
+training:
+  batch_size: 3
+  epochs: 50
+  learning_rate: 0.00001
+  early_stopping_patience: 10
+
+outputs:
+  checkpoint: outputs/best_model.keras
+  scaler: outputs/numerical_scaler.joblib
+  history_csv: outputs/history.csv

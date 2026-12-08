@@ -1,0 +1,23 @@
+{
+  "train_images": "data/train/images",
+  "train_masks": "data/train/masks",
+  "train_numerical_csv": "data/train/numerical_features.csv",
+  "val_images": "data/val/images",
+  "val_masks": "data/val/masks",
+  "val_numerical_csv": "data/val/numerical_features.csv",
+  "metadata_columns": 2,
+  "image_height": 256,
+  "image_width": 256,
+  "batch_size": 3,
+  "epochs": 40,
+  "fine_tune_epochs": 50,
+  "learning_rate": 0.0002,
+  "fine_tune_learning_rate": 0.0001,
+  "fine_tune_from_layer": 40,
+  "threshold": 0.5,
+  "seed": 42,
+  "augmentation": true,
+  "checkpoint_dir": "outputs/checkpoints",
+  "history_dir": "outputs/history",
+  "model_dir": "models"
+}
