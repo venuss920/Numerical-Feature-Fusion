@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Numerical Feature Fusion for Image Segmentation
 
 A Python implementation of a U-Net-style binary segmentation model that combines RGB image information with a 12-dimensional numerical feature vector.
