@@ -90,15 +90,3 @@ However, the proposed DenseNet201 + U-Net architecture achieves considerably bet
 The validation Mean IoU improves from 0.8378 to 0.9213, corresponding to an improvement of approximately 8.35 percentage points.
 
 This comparison highlights the benefits of using transfer learning with a pre-trained DenseNet201 encoder combined with a U-Net decoder for pixel-wise window segmentation.
-
-## 8. Results Directory
-
-Training and validation visualizations are stored in the following directory:
-
-```text
-results/
-└── unet_model/
-    ├── README.md
-    ├── dice_loss.png
-    └── mean_iou.png
-```
