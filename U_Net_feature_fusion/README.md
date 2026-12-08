@@ -150,10 +150,7 @@ PYTHONPATH=src pytest
 
 See [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) for tensor contracts, data assumptions, training lifecycle, and implementation notes.
 
-## Implementation note
 
-This repository is a maintainable Python-module refactor of the research notebook. It preserves the main model concept and default tensor dimensions while improving data pairing, preprocessing, configuration, and training reproducibility. Validate the refactored pipeline against the original experiment before comparing reported metrics.
-=======
 
 
 
